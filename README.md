@@ -49,4 +49,4 @@ Noura Mohamed. GitHub: [NouraMohamed7](https://github.com/NouraMohamed7)
 
 ## Credits
 
-This project was updated by Soha.
+Soha worked on this project with Noura.
