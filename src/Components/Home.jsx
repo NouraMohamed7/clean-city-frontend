@@ -1,4 +1,3 @@
-import React from "react";
 import img1 from "../assets/cln.png";
 import { Link } from "react-router-dom";
 import img2 from "../assets/goal.png";
