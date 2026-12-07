@@ -22,7 +22,7 @@ export default function Home() {
             width: "100%", height: "100%",
             backgroundColor: "rgba(6, 78, 59, 0.4)", zIndex: 1
           }}></div>
-          <img src={img1} style={{
+          <img src={img1} alt="" style={{
             position: "absolute", top: 0, left: 0,
             width: "100%", height: "100%", objectFit: "cover"
           }} />
@@ -94,7 +94,7 @@ export default function Home() {
                 </div>
               </div>
               <div className="col-12 col-md-6">
-                <img src={img2} className="img-fluid shadow"
+                <img src={img2} alt="Volunteers collecting waste together" className="img-fluid shadow"
                   style={{ borderRadius: "1.5rem" }} />
               </div>
             </div>
@@ -171,7 +171,7 @@ export default function Home() {
             ].map((card, i) => (
               <div key={i} className="col-12 col-sm-6 col-md-3">
                 <div className="card border-0 shadow-sm h-100" style={{ borderRadius: "1rem", overflow: "hidden" }}>
-                  <img src={card.img} className="card-img-top"
+                  <img src={card.img} alt={card.loc} className="card-img-top"
                     style={{ height: "176px", objectFit: "cover" }} />
                   <div className="card-body pt-2">
                     <div className="d-flex justify-content-between align-items-center mb-2">
