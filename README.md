@@ -1,18 +1,52 @@
-# React + Vite
+# CleanCity Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React front end for CleanCity, a waste reporting platform (graduation project, work in progress).
 
-Currently, two official plugins are available:
+**Status:** the landing page is done. The Map, Reports and Companies pages are placeholders and are not connected to the backend API yet. The numbers on the home page (reports, activity, leaders) are sample data.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What is built
 
-## React Compiler
+- Responsive landing page: hero, impact stats, how it works, recent activity cards, community leaders
+- Navbar and footer, routing between pages
+- i18n setup (English and Arabic files)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Planned
 
-## Expanding the ESLint configuration
+- Reports page connected to the API
+- Map of reported locations
+- Companies page
+- Login and register
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-This project was updated by Soha.
+## Tech stack
 
+React 19, Vite, React Router, Bootstrap 5, Font Awesome, i18next
+
+## Run locally
+
+```bash
+git clone https://github.com/NouraMohamed7/clean-city-frontend.git
+cd clean-city-frontend
+cp .env.example .env
+npm install
+npm run dev
+```
+
+Needs Node 20 or newer. `npm run build` makes a production build.
+
+## Structure
+
+```
+src/
+  Components/   Home, Navbar, Footer, Map, Reports, Companies
+  mainLayout/   shared layout (navbar + page + footer)
+  locales/      en.json, ar.json
+  services/     API helpers
+```
+
+## Author
+
+Noura Mohamed. GitHub: [NouraMohamed7](https://github.com/NouraMohamed7)
+
+## Credits
+
+Soha worked on this project with Noura.

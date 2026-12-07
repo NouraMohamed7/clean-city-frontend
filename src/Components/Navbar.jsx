@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { NavLink } from "react-router-dom";
 
 export default function Navbar() {
@@ -18,9 +18,9 @@ export default function Navbar() {
 
           {/* Logo */}
           <NavLink to="/" className="text-decoration-none">
-            <h1 className="fw-bolder mb-0" style={{ color: "#166534", fontSize: "1.3rem" }}>
+            <span className="fw-bolder mb-0" style={{ color: "#166534", fontSize: "1.3rem" }}>
               CleanCity
-            </h1>
+            </span>
           </NavLink>
 
           {/* Desktop Links */}
@@ -45,7 +45,7 @@ export default function Navbar() {
 
           {/* Right Side */}
           <div className="d-flex align-items-center gap-3">
-            <i className="fa-solid fa-globe fs-5" style={{ color: "#22c55e", cursor: "pointer" }}></i>
+            <i aria-hidden="true" className="fa-solid fa-globe fs-5" style={{ color: "#22c55e", cursor: "pointer" }}></i>
 
             {/* Desktop Buttons */}
             <button className="btn text-white d-none d-lg-block px-4 py-2"
@@ -61,6 +61,8 @@ export default function Navbar() {
             <button
               className="btn text-white d-lg-none px-3 py-1 fs-5"
               style={{ backgroundColor: "#16a34a", borderRadius: "0.5rem" }}
+              aria-label="Toggle menu"
+              aria-expanded={open}
               onClick={() => setOpen(!open)}
             >
               {open ? "✕" : "☰"}

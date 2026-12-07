@@ -1,4 +1,3 @@
-import React from 'react'
 import { Link } from 'react-router-dom'
 
 export default function Footer() {
@@ -16,9 +15,9 @@ export default function Footer() {
 
           {/* Logo */}
           <Link to="/" className="text-decoration-none mb-3 mb-md-0">
-            <h1 className="fw-bolder mb-0" style={{ color: "#4ade80", fontSize: "1.3rem" }}>
+            <span className="fw-bolder mb-0" style={{ color: "#4ade80", fontSize: "1.3rem" }}>
               CleanCity
-            </h1>
+            </span>
           </Link>
 
           {/* Links */}

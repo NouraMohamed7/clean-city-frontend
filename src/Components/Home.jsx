@@ -1,4 +1,3 @@
-import React from "react";
 import img1 from "../assets/cln.png";
 import { Link } from "react-router-dom";
 import img2 from "../assets/goal.png";
@@ -22,7 +21,7 @@ export default function Home() {
             width: "100%", height: "100%",
             backgroundColor: "rgba(6, 78, 59, 0.4)", zIndex: 1
           }}></div>
-          <img src={img1} style={{
+          <img src={img1} alt="" style={{
             position: "absolute", top: 0, left: 0,
             width: "100%", height: "100%", objectFit: "cover"
           }} />
@@ -79,7 +78,7 @@ export default function Home() {
                   municipal management.
                 </p>
                 <div className="d-flex flex-wrap gap-3 mt-2">
-                  <Link to="/Reports">
+                  <Link to="/reports">
                     <button className="btn px-4 py-3 fw-semibold"
                       style={{ backgroundColor: "#065f46", color: "#f0fdf4", borderRadius: "1.5rem" }}>
                       Report Now
@@ -94,7 +93,7 @@ export default function Home() {
                 </div>
               </div>
               <div className="col-12 col-md-6">
-                <img src={img2} className="img-fluid shadow"
+                <img src={img2} alt="Volunteers collecting waste together" className="img-fluid shadow"
                   style={{ borderRadius: "1.5rem" }} />
               </div>
             </div>
@@ -158,7 +157,7 @@ export default function Home() {
           </div>
           <div className="d-flex justify-content-between align-items-center mb-3">
             <p className="text-muted small mb-0">Real-time reports coming in from your fellow citizens.</p>
-            <Link to="/Reports" className="fw-semibold text-decoration-none"
+            <Link to="/reports" className="fw-semibold text-decoration-none"
               style={{ color: "#047857" }}>View All Reports →</Link>
           </div>
 
@@ -171,7 +170,7 @@ export default function Home() {
             ].map((card, i) => (
               <div key={i} className="col-12 col-sm-6 col-md-3">
                 <div className="card border-0 shadow-sm h-100" style={{ borderRadius: "1rem", overflow: "hidden" }}>
-                  <img src={card.img} className="card-img-top"
+                  <img src={card.img} alt={card.loc} className="card-img-top"
                     style={{ height: "176px", objectFit: "cover" }} />
                   <div className="card-body pt-2">
                     <div className="d-flex justify-content-between align-items-center mb-2">
