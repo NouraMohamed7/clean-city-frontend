@@ -10,7 +10,7 @@ const route =    createBrowserRouter([{
   path:""  ,element:<MainLayOut/>,children:[
     {index:true , element:<Home/>},
     {path:"map", element:<Map/>},
-    {path:"Reports", element:<Reports/>},
+    {path:"reports", element:<Reports/>},
     {path:"companies" , element:<Companies/>},
   ]
 }])

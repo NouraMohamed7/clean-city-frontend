@@ -79,7 +79,7 @@ export default function Home() {
                   municipal management.
                 </p>
                 <div className="d-flex flex-wrap gap-3 mt-2">
-                  <Link to="/Reports">
+                  <Link to="/reports">
                     <button className="btn px-4 py-3 fw-semibold"
                       style={{ backgroundColor: "#065f46", color: "#f0fdf4", borderRadius: "1.5rem" }}>
                       Report Now
@@ -158,7 +158,7 @@ export default function Home() {
           </div>
           <div className="d-flex justify-content-between align-items-center mb-3">
             <p className="text-muted small mb-0">Real-time reports coming in from your fellow citizens.</p>
-            <Link to="/Reports" className="fw-semibold text-decoration-none"
+            <Link to="/reports" className="fw-semibold text-decoration-none"
               style={{ color: "#047857" }}>View All Reports →</Link>
           </div>
 
