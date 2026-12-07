@@ -3,7 +3,7 @@ import MainLayOut from './mainLayout/MainLayOut'
 import Home from './Components/Home'
 import Map from './Components/Map'
 import Reports from './Components/Reports'
-import Comprasies from './Components/Comprasies'
+import Companies from './Components/Companies'
 
 
 const route =    createBrowserRouter([{
@@ -11,7 +11,7 @@ const route =    createBrowserRouter([{
     {index:true , element:<Home/>},
     {path:"map", element:<Map/>},
     {path:"Reports", element:<Reports/>},
-    {path:"companies" , element:<Comprasies/>},
+    {path:"companies" , element:<Companies/>},
   ]
 }])
 

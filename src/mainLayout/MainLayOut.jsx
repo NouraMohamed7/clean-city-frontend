@@ -2,7 +2,7 @@ import React from 'react'
 import { Outlet } from 'react-router-dom'
 import Navbar from '../Components/Navbar'
 
-import Fotter from '../Components/Fotter'
+import Footer from '../Components/Footer'
 
 export default function MainLayOut() {
   return (
@@ -11,7 +11,7 @@ export default function MainLayOut() {
 
     <Outlet/>
 
-    <Fotter/>
+    <Footer/>
 
 
 
