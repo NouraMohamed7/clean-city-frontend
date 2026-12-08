@@ -1,17 +1,37 @@
-// All services will be implemented when backend is ready
+import api from './api'
 
-export const authService = {
-  login: () => Promise.resolve({ user: null, token: null }),
-  register: () => Promise.resolve({ user: null, token: null }),
-  logout: () => Promise.resolve(),
-  me: () => Promise.resolve(null),
+// Laravel answers either { data: [...] } or { data: { data: [...], meta } } for paginated lists.
+function list(payload) {
+  const d = payload?.data
+  if (Array.isArray(d)) return { items: d, meta: payload.meta || null }
+  if (Array.isArray(d?.data)) return { items: d.data, meta: d.meta || d }
+  return { items: [], meta: null }
 }
 
-export const reportService = {}
-export const companyService = {}
-export const userService = {}
-export const leaderboardService = {}
-export const categoryService = {}
-export const cityService = {}
-export const notificationService = {}
-export const adminService = {}
+function one(payload) {
+  return payload?.data ?? null
+}
+
+export const reportService = {
+  list: async (params = {}) => {
+    const qs = new URLSearchParams(Object.entries(params).filter(([, v]) => v !== '' && v != null)).toString()
+    return list(await api.get(`/reports${qs ? `?${qs}` : ''}`))
+  },
+  get: async (id) => one(await api.get(`/reports/${id}`)),
+}
+
+export const companyService = {
+  list: async () => list(await api.get('/companies')),
+}
+
+export const cityService = {
+  list: async () => list(await api.get('/cities')),
+}
+
+export const categoryService = {
+  list: async () => list(await api.get('/categories')),
+}
+
+export const leaderboardService = {
+  get: async () => one(await api.get('/leaderboard')),
+}

@@ -4,6 +4,7 @@ import Home from './Components/Home'
 import Map from './Components/Map'
 import Reports from './Components/Reports'
 import Companies from './Components/Companies'
+import ReportDetail from './Components/ReportDetail'
 
 
 const route =    createBrowserRouter([{
@@ -11,6 +12,7 @@ const route =    createBrowserRouter([{
     {index:true , element:<Home/>},
     {path:"map", element:<Map/>},
     {path:"reports", element:<Reports/>},
+    {path:"reports/:id", element:<ReportDetail/>},
     {path:"companies" , element:<Companies/>},
   ]
 }])
