@@ -17,7 +17,7 @@ export const reportService = {
     const qs = new URLSearchParams(Object.entries(params).filter(([, v]) => v !== '' && v != null)).toString()
     return list(await api.get(`/reports${qs ? `?${qs}` : ''}`))
   },
-  get: async (id) => one(await api.get(`/reports/${id}`)),
+  get: async (id) => one(await api.get(`/reports/${id}/public`)),
 }
 
 export const companyService = {
