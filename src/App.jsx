@@ -3,25 +3,31 @@ import MainLayOut from './mainLayout/MainLayOut'
 import Home from './Components/Home'
 import Map from './Components/Map'
 import Reports from './Components/Reports'
-import Companies from './Components/Companies'
 import ReportDetail from './Components/ReportDetail'
+import SubmitReport from './Components/SubmitReport'
+import Companies from './Components/Companies'
+import Login from './Components/Login'
+import Register from './Components/Register'
+import { AuthProvider } from './context/AuthContext'
 
-
-const route =    createBrowserRouter([{
-  path:""  ,element:<MainLayOut/>,children:[
-    {index:true , element:<Home/>},
-    {path:"map", element:<Map/>},
-    {path:"reports", element:<Reports/>},
-    {path:"reports/:id", element:<ReportDetail/>},
-    {path:"companies" , element:<Companies/>},
+const route = createBrowserRouter([{
+  path: "", element: <MainLayOut />, children: [
+    { index: true, element: <Home /> },
+    { path: "map", element: <Map /> },
+    { path: "reports", element: <Reports /> },
+    { path: "reports/new", element: <SubmitReport /> },
+    { path: "reports/:id", element: <ReportDetail /> },
+    { path: "companies", element: <Companies /> },
+    { path: "login", element: <Login /> },
+    { path: "register", element: <Register /> },
   ]
 }])
 
 function App() {
   return (
-    <>
-    <RouterProvider router={route}></RouterProvider>
-    </>
+    <AuthProvider>
+      <RouterProvider router={route} />
+    </AuthProvider>
   )
 }
 
