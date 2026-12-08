@@ -5,7 +5,7 @@ export default function Footer() {
     <div style={{ backgroundColor: "#ecfdf5" }} className="shadow px-4 py-5 my-3">
       <div className="container" style={{ maxWidth: "75%" }}>
         <p className="text-center small mb-2" style={{ color: "#065f46" }}>
-          Demo build - sample data, not connected to a live service yet.
+          Demo build - sample data, not a real city service.
         </p>
         <footer
           className="d-flex flex-column flex-md-row align-items-center justify-content-between px-4 py-3 rounded-3"

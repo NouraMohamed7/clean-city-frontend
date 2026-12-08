@@ -23,7 +23,7 @@ export default function Navbar() {
             </span>
             <span
               className="badge"
-              title="Demo build - sample data, not connected to a live service yet"
+              title="Demo build - sample data, not a real city service."
               style={{
                 backgroundColor: "#fef3c7",
                 color: "#92400e",
