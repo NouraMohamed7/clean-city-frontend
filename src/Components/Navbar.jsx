@@ -17,9 +17,22 @@ export default function Navbar() {
         <div className="d-flex align-items-center justify-content-between" style={{ height: "64px" }}>
 
           {/* Logo */}
-          <NavLink to="/" className="text-decoration-none">
+          <NavLink to="/" className="text-decoration-none d-flex align-items-center gap-2">
             <span className="fw-bolder mb-0" style={{ color: "#166534", fontSize: "1.3rem" }}>
               CleanCity
+            </span>
+            <span
+              className="badge"
+              title="Demo build - sample data, not connected to a live service yet"
+              style={{
+                backgroundColor: "#fef3c7",
+                color: "#92400e",
+                border: "1px solid #fcd34d",
+                fontSize: "0.65rem",
+                letterSpacing: "0.08em",
+              }}
+            >
+              DEMO
             </span>
           </NavLink>
 
@@ -49,10 +62,12 @@ export default function Navbar() {
 
             {/* Desktop Buttons */}
             <button className="btn text-white d-none d-lg-block px-4 py-2"
+              title="Not available in this demo yet"
               style={{ backgroundColor: "#22c55e", borderRadius: "0.5rem" }}>
               Login
             </button>
             <button className="btn text-white d-none d-lg-block px-4 py-2"
+              title="Not available in this demo yet"
               style={{ backgroundColor: "#22c55e", borderRadius: "0.5rem" }}>
               Register
             </button>
@@ -96,10 +111,12 @@ export default function Navbar() {
 
             <div className="d-flex gap-3 pt-2">
               <button className="btn text-white flex-fill py-2"
+                title="Not available in this demo yet"
                 style={{ backgroundColor: "#22c55e", borderRadius: "0.5rem" }}>
                 Login
               </button>
               <button className="btn text-white flex-fill py-2"
+                title="Not available in this demo yet"
                 style={{ backgroundColor: "#22c55e", borderRadius: "0.5rem" }}>
                 Register
               </button>

@@ -36,9 +36,8 @@ export default function Home() {
                 CleanCity connects citizens to report pollution & keep cities clean
               </h1>
               <p className="mb-4" style={{ color: "#f7fee7", fontSize: "1.2rem" }}>
-                Join thousands of citizens who are actively reporting waste,
-                pollution, and environmental issues to help build a cleaner and
-                healthier city for everyone.
+                A place for citizens to report waste and pollution in their
+                neighbourhood, and for cities to see it and act.
               </p>
               <button className="btn fw-bold text-uppercase px-5 py-3"
                 style={{
@@ -73,9 +72,8 @@ export default function Home() {
                   Together for a <span style={{ color: "#047857" }}>Cleaner City</span>
                 </h2>
                 <p style={{ color: "#065f46" }} className="py-2">
-                  Empower your neighborhood. Join thousands of citizens reporting waste
-                  and tracking environmental improvements across Egypt using AI-driven
-                  municipal management.
+                  Empower your neighborhood. Report waste and pollution where you live,
+                  and give municipal teams the details they need to act on it.
                 </p>
                 <div className="d-flex flex-wrap gap-3 mt-2">
                   <Link to="/reports">
@@ -120,6 +118,9 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <p className="text-center text-muted small mt-3 mb-0">
+            Sample data - these figures are examples, not live counts.
+          </p>
         </div>
 
         {/* How It Works Section */}
@@ -133,9 +134,9 @@ export default function Home() {
             </p>
             <div className="row g-4">
               {[
-                { icon: "fa-regular fa-camera", title: "1. Report waste with photo", desc: "Capture a photo and drop a pin. Our system detects the waste type and severity automatically." },
-                { icon: "fa-solid fa-robot", title: "2. AI assigns to company", desc: "Reports are instantly routed to the relevant municipal zone and waste management companies." },
-                { icon: "fa-solid fa-star", title: "3. Community gets cleaner", desc: "Watch the progress in real-time and earn points for your contribution to environmental safety." },
+                { icon: "fa-regular fa-camera", title: "1. Report waste with photo", desc: "Capture a photo and drop a pin. You choose the waste type and how serious it is." },
+                { icon: "fa-solid fa-building", title: "2. Sent to the right company", desc: "The report goes to the waste management company responsible for that zone." },
+                { icon: "fa-solid fa-star", title: "3. Community gets cleaner", desc: "Follow the report from submitted to resolved, and earn points for taking part." },
               ].map((step, i) => (
                 <div key={i} className="col-12 col-md-4 d-flex flex-column align-items-center px-4">
                   <div className="rounded-circle d-flex justify-content-center align-items-center mb-4"
@@ -147,16 +148,19 @@ export default function Home() {
                 </div>
               ))}
             </div>
+            <p className="text-center small mt-4 mb-0" style={{ color: "#047857" }}>
+              The report form and the company side are still being built.
+            </p>
           </div>
         </div>
 
         {/* Live Activity Section */}
         <div className="container py-5">
           <div className="d-flex justify-content-between align-items-center mb-1">
-            <h4 className="fw-bold" style={{ color: "#059669", fontSize: "1.8rem" }}>Live Activity</h4>
+            <h4 className="fw-bold" style={{ color: "#059669", fontSize: "1.8rem" }}>Recent Activity</h4>
           </div>
           <div className="d-flex justify-content-between align-items-center mb-3">
-            <p className="text-muted small mb-0">Real-time reports coming in from your fellow citizens.</p>
+            <p className="text-muted small mb-0">Sample reports, showing what the feed will look like.</p>
             <Link to="/reports" className="fw-semibold text-decoration-none"
               style={{ color: "#047857" }}>View All Reports →</Link>
           </div>
@@ -203,7 +207,7 @@ export default function Home() {
               <div className="card border-0 shadow p-4" style={{ borderRadius: "1.5rem" }}>
                 <div className="text-center mb-4">
                   <h4 className="fw-bold" style={{ color: "#059669" }}>Community Leaders</h4>
-                  <p className="text-muted small mt-1">The environmental heroes of the month.</p>
+                  <p className="text-muted small mt-1">Sample leaderboard - example entries, not real users.</p>
                 </div>
 
                 {[
